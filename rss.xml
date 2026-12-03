@@ -1,0 +1,81 @@
+
+<rss xmlns:dc="https://purl.org/dc/elements/1.1/" xmlns:content="https://purl.org/rss/1.0/modules/content/" xmlns:atom="https://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Deepak Tomar | Software Engineer & Architect (Backend focused Full Stack)</title>
+    <link>https://deepaktomar2032.github.io</link>
+    <description>Software Engineer specializing in backend focused full-stack development with Node.js, 
+TypeScript, and cloud infrastructure. Building scalable systems, modern web products, and production-ready platforms.</description>
+    
+        <item>
+          <title>What If Your App Didn't Need a Browser At All?</title>
+          <description>A tiny coffee shop called terminal.shop proved you can build a fully working app - with auth, payments, and a UI - entirely inside the terminal over SSH. Here's what that means for your next project.</description>
+          <link>https://deepaktomar2032.github.io/blogs/ssh-terminal-app/</link>
+          <pubDate>2026-03-10T00:00:00.000Z</pubDate>
+          <category term="SSH" /><category term="Terminal" /><category term="Go" /><category term="Developer Tools" /><category term="Charm" />
+          <media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://deepaktomar2032.github.io/images/blogs/ssh-terminal-app/cover.jpg"/>
+          <media:content xmlns:media="http://search.yahoo.com/mrss/" medium="image" url="https://deepaktomar2032.github.io/images/blogs/ssh-terminal-app/cover.jpg"/>
+        </item>
+      
+        <item>
+          <title>Is Your Code Clean - Or Just Working?</title>
+          <description>Most developers write code that *works*. But working code and *clean* code? That's two very different things. Here are 10 golden rules that'll make your teammates stop cursing your name at 2am.</description>
+          <link>https://deepaktomar2032.github.io/blogs/clean-code/</link>
+          <pubDate>2026-03-09T00:00:00.000Z</pubDate>
+          <category term="Software Development" /><category term="Clean Code" /><category term="Best Practices" /><category term="Programming" />
+          <media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://deepaktomar2032.github.io/images/blogs/clean-code/cover.jpg"/>
+          <media:content xmlns:media="http://search.yahoo.com/mrss/" medium="image" url="https://deepaktomar2032.github.io/images/blogs/clean-code/cover.jpg"/>
+        </item>
+      
+        <item>
+          <title>Why Writing Good Software Is More Than Just Making It Work?</title>
+          <description>Software that "just works" is not always good software. Behind the scenes, many developers are fighting a quiet battle against messy code, rushed deadlines, and technical debt. This is the story behind the idea of software craftsmanship.</description>
+          <link>https://deepaktomar2032.github.io/blogs/software-craftmanship/</link>
+          <pubDate>2026-03-08T00:00:00.000Z</pubDate>
+          <category term="Clean Code" /><category term="Software Craftmanship" />
+          <media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://deepaktomar2032.github.io/images/blogs/software-craftmanship/cover.jpg"/>
+          <media:content xmlns:media="http://search.yahoo.com/mrss/" medium="image" url="https://deepaktomar2032.github.io/images/blogs/software-craftmanship/cover.jpg"/>
+        </item>
+      
+        <item>
+          <title>Why My Banking App Keeps Logging Me Out? (No, It’s Not Just You!)</title>
+          <description>Ever wondered why your banking or finance app logs you out again and again? It’s not broken - it’s protecting you. Let’s break down what’s really happening in simple terms.</description>
+          <link>https://deepaktomar2032.github.io/blogs/json-web-token/</link>
+          <pubDate>2026-03-05T00:00:00.000Z</pubDate>
+          <category term="Security" /><category term="JWT" /><category term="Authentication" /><category term="Mobile Apps" />
+          <media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://deepaktomar2032.github.io/images/blogs/json-web-token/cover.jpg"/>
+          <media:content xmlns:media="http://search.yahoo.com/mrss/" medium="image" url="https://deepaktomar2032.github.io/images/blogs/json-web-token/cover.jpg"/>
+        </item>
+      
+        <item>
+          <title>Designing Mature REST APIs - The Role of HATEOAS</title>
+          <description>HATEOAS is often ignored in modern API design. This article explores what it really means and why it represents true REST maturity.</description>
+          <link>https://deepaktomar2032.github.io/blogs/hateoas-architecture/</link>
+          <pubDate>2026-03-01T00:00:00.000Z</pubDate>
+          <category term="API" /><category term="REST" /><category term="Architecture" /><category term="Backend" />
+          <media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://deepaktomar2032.github.io/images/blogs/hateoas-architecture/cover.jpg"/>
+          <media:content xmlns:media="http://search.yahoo.com/mrss/" medium="image" url="https://deepaktomar2032.github.io/images/blogs/hateoas-architecture/cover.jpg"/>
+        </item>
+      
+        <item>
+          <title>What Makes the C4 Model Different From Every Other Diagram?</title>
+          <description>Most architecture diagrams raise more questions than they answer. The C4 Model brings structure, zoom levels, and a shared vocabulary that actually sticks.</description>
+          <link>https://deepaktomar2032.github.io/blogs/c4-model/</link>
+          <pubDate>2026-02-25T00:00:00.000Z</pubDate>
+          <category term="Architecture" /><category term="C4Model" /><category term="Documentation" /><category term="SoftwareDesign" />
+          <media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://deepaktomar2032.github.io/images/blogs/c4-model/cover.jpg"/>
+          <media:content xmlns:media="http://search.yahoo.com/mrss/" medium="image" url="https://deepaktomar2032.github.io/images/blogs/c4-model/cover.jpg"/>
+        </item>
+      
+        <item>
+          <title>How Password Security Has Changed?</title>
+          <description>A professional look at protecting user data, from basic hashing to modern industry standards.</description>
+          <link>https://deepaktomar2032.github.io/blogs/storing-passwords/</link>
+          <pubDate>2026-02-15T00:00:00.000Z</pubDate>
+          <category term="Security" /><category term="Architecture" /><category term="Hashing" /><category term="Authentication" />
+          <media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://deepaktomar2032.github.io/images/blogs/storing-passwords/cover.jpg"/>
+          <media:content xmlns:media="http://search.yahoo.com/mrss/" medium="image" url="https://deepaktomar2032.github.io/images/blogs/storing-passwords/cover.jpg"/>
+        </item>
+      
+	.join('')}
+  </channel>
+</rss>
